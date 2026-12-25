@@ -47,8 +47,8 @@
  * ============================================================================
  */
 
-#ifndef _EVE_EXAMPLE_H
-#define _EVE_EXAMPLE_H
+#ifndef EVE_EXAMPLE_H_
+#define EVE_EXAMPLE_H_
 
 #include <stdint.h>
 
@@ -56,7 +56,7 @@
 
 #ifdef __cplusplus
 extern "C" {
-#endif /* __cplusplus */
+#endif // __cplusplus
 
 /**
  @brief Definitions of handles for custom fonts and bitmaps.
@@ -101,6 +101,6 @@ void eve_example(void);
 
 #ifdef __cplusplus
 } /* extern "C" */
-#endif /* __cplusplus */
+#endif // __cplusplus
 
-#endif /* _EVE_EXAMPLE_H */
+#endif // EVE_EXAMPLE_H_
