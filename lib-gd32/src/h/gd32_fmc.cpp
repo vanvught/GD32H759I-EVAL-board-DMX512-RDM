@@ -25,6 +25,7 @@
 
 #include <cstdint>
 #include <span>
+#include <utility>
 #include <cassert>
 
 #include "gd32_fmc.h"
@@ -147,12 +148,12 @@ bool Erase(uint32_t offset, uint32_t length, Result& result) {
 
         default:
             assert(0);
-            __builtin_unreachable();
+            std::unreachable();
             break;
     }
 
     assert(0);
-    __builtin_unreachable();
+    std::unreachable();
     return true;
 }
 
@@ -231,7 +232,7 @@ bool Write(uint32_t offset, std::span<const uint8_t> buffer, Result& result) {
 
         default:
             assert(false);
-            __builtin_unreachable();
+            std::unreachable();
     }
 }
 } // namespace gd32::fmc
